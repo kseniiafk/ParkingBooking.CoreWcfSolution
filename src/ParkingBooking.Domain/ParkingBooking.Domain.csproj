@@ -1,0 +1,6 @@
+
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\ParkingBooking.Contracts\ParkingBooking.Contracts.csproj" />
+  </ItemGroup>
+</Project>
